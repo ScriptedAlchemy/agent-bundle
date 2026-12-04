@@ -116,7 +116,7 @@
     "@rsbuild/core": "2.3.2",
     "@rsbuild/plugin-react": "2.1.1",
     "@rslib/core": "1.0.7",
-    "@rslint/core": "0.10.1",
+    "@rslint/core": "0.11.0",
     "@rstackjs/load-config": "1.0.2",
     "acorn": "8.19.0",
     "ajv": "8.20.0",
