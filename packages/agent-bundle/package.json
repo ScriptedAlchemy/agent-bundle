@@ -118,7 +118,7 @@
     "@rslib/core": "1.0.7",
     "@rslint/core": "0.10.1",
     "@rstackjs/load-config": "1.0.2",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
     "chokidar": "6.0.0",
