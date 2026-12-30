@@ -114,7 +114,7 @@
     "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
     "@rsbuild/core": "2.3.2",
-    "@rsbuild/plugin-react": "2.1.1",
+    "@rsbuild/plugin-react": "2.1.2",
     "@rslib/core": "1.0.7",
     "@rslint/core": "0.10.1",
     "@rstackjs/load-config": "1.0.2",
